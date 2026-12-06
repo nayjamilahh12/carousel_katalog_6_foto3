@@ -1,0 +1,57 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Photo Carousel</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="container">
+
+    <p class="subtitle">A LITTLE COLLECTION</p>
+    <h1>My Gallery</h1>
+    <p class="description">
+      A collection of beautiful moments.
+    </p>
+
+    <div class="carousel">
+
+      <button class="arrow prev" id="prev">
+        &#10094;
+      </button>
+
+      <div class="slides">
+
+        <img src="images/foto1.jpg" class="slide active" alt="Foto 1">
+        <img src="images/foto2.jpg" class="slide" alt="Foto 2">
+        <img src="images/foto3.jpg" class="slide" alt="Foto 3">
+        <img src="images/foto4.jpg" class="slide" alt="Foto 4">
+        <img src="images/foto5.jpg" class="slide" alt="Foto 5">
+        <img src="images/foto6.jpg" class="slide" alt="Foto 6">
+
+      </div>
+
+      <button class="arrow next" id="next">
+        &#10095;
+      </button>
+
+    </div>
+
+    <div class="counter">
+      <span id="current">01</span>
+      <span class="line"></span>
+      <span>06</span>
+    </div>
+
+    <div class="dots" id="dots"></div>
+
+    <p class="footer">MADE WITH LOVE ♡</p>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
